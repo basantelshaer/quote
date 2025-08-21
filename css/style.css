@@ -1,0 +1,9 @@
+.header{
+    background-image:url(../images/nature-landscape-with-hand-holding-frame.jpg);
+    height: 100vh;
+    background-position: center center;
+    background-size: cover;
+}
+.content{
+    padding-top: 85px;
+}
